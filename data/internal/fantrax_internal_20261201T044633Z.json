@@ -1,0 +1,12 @@
+{
+ "exported_utc": "2026-12-01T04:46:33.262945+00:00",
+ "context": {
+  "target_period": 6,
+  "period_complete": true
+ },
+ "status": {
+  "auth": "no_cookie"
+ },
+ "transactions": null,
+ "player_scores": null
+}
